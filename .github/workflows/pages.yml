@@ -25,6 +25,7 @@ jobs:
           git archive HEAD | tar -x -C public
           rm -f public/CNAME public/payment-test.html public/google68af40ba782043ee.html
           sed -i 's/knowledgedaily4u[.]online/leanplate.online/g' public/robots.txt public/sitemap.xml
+          sed -i -E 's#src="app[.]js([?]v=[A-Za-z0-9_-]+)?"#src="app.js?v=compact-26dbcf5"#g' public/*.html
           test -s public/index.html && test -s public/account.html
       - uses: actions/upload-pages-artifact@v3
         with:
