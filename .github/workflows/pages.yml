@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: vishnunair128/knowledgedaily4u
-          ref: ef40bb578fdf0698a296774191870778827948fb
+          ref: 26dbcf5efb0b6af86862a7406c0d0b69fc0ef4a4
           persist-credentials: false
       - name: Stage released site only
         run: |
